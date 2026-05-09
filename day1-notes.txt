@@ -1,0 +1,8 @@
+
+                             SALESFORCE
+DAY-1
+
+#salesforce is a platform which is used to manage the data and the customers,and also monitar the sales of the company or the business and stores the data in the cloud
+
+#CRM-Customer Relationship Management
+
